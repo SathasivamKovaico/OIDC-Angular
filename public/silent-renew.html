@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8" />
+  <title>Silent Renew</title>
+</head>
+<body>
+<script>
+  // This page is loaded in an iframe by oidc-client-ts for silent token renewal.
+  // It only needs to call the library's callback processing.
+  import('oidc-client-ts').then(m => m.UserManager.signinSilentCallback());
+</script>
+</body>
+</html>
